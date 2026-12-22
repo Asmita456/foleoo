@@ -1,0 +1,95 @@
+.gm-order-add {
+  position: relative;
+  z-index: 2;
+  border: 1px solid var(--gm-accent);
+  background: white;
+  color: #24392d;
+  border-radius: 8px;
+  padding: 7px 12px;
+  min-height: 36px;
+  margin-top: 8px;
+  font-weight: 650;
+  cursor: pointer;
+}
+.gm-order-rail {
+  position: fixed;
+  z-index: 30;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  display: grid;
+  border: 1px solid #cfdad3;
+  border-right: 0;
+  border-radius: 14px 0 0 14px;
+  overflow: hidden;
+  box-shadow: 0 3px 14px #162d1d26;
+}
+.gm-order-rail button {
+  display: grid;
+  place-items: center;
+  min-height: 46px;
+  width: calc(46px + env(safe-area-inset-right));
+  padding-right: env(safe-area-inset-right);
+  cursor: pointer;
+}
+.gm-order-rail button:focus-visible {
+  outline-offset: -4px;
+}
+.gm-cart-shortcut {
+  background: var(--gm-accent);
+  color: var(--gm-on-accent);
+}
+.gm-orders-shortcut {
+  background: white;
+  color: #254336;
+}
+.gm-order-rail button + button {
+  border-top: 1px solid #cfdad3;
+}
+.order-form {
+  display: grid;
+  gap: 14px;
+}
+.cart-line,
+.cart-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+.cart-line {
+  border-bottom: 1px solid #e0e5df;
+  padding: 8px 0;
+}
+.cart-line small {
+  display: block;
+  margin-top: 3px;
+}
+.cart-line strong,
+.cart-line span {
+  overflow-wrap: anywhere;
+}
+.order-stepper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.order-stepper button {
+  background: white;
+  border: 1px solid #c9d3c9;
+  border-radius: 7px;
+  width: 36px;
+  height: 36px;
+  cursor: pointer;
+}
+.order-cancel {
+  color: #8c3232;
+}
+.order-cancel-confirm {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.order-cancel-confirm p {
+  width: 100%;
+}

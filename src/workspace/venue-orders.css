@@ -1,0 +1,173 @@
+.venue-orders {
+  width: 100%;
+  min-width: 0;
+}
+.order-list {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 325px), 1fr));
+  align-items: start;
+}
+.order-ticket,
+.order-plan {
+  padding: 20px;
+}
+.order-ticket header,
+.order-ticket footer,
+.order-ticket li,
+.order-queue-tools,
+.order-plan {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.order-ticket header {
+  align-items: flex-start;
+}
+.order-ticket h2 {
+  margin: 4px 0;
+  font-size: 21px;
+  overflow-wrap: anywhere;
+}
+.order-ticket small {
+  color: #526158;
+}
+.order-ticket-details {
+  margin-bottom: 10px;
+  border-bottom: 1px solid #e2e8df;
+}
+.order-ticket-items {
+  padding: 4px 0 8px;
+}
+.order-ticket-items > strong {
+  font-size: 13px;
+  color: #526158;
+}
+.order-ticket-items ul {
+  list-style: none;
+  padding: 0;
+  margin: 4px 0;
+}
+.order-ticket-items li > :last-child {
+  white-space: nowrap;
+}
+.order-ticket-details > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 40px;
+  padding: 4px 0;
+  cursor: pointer;
+}
+.order-ticket-details > summary::-webkit-details-marker {
+  display: none;
+}
+.order-details-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: #285234;
+}
+.order-ticket-details .when-open,
+.order-ticket-details[open] .when-closed {
+  display: none;
+}
+.order-ticket-details[open] .when-open {
+  display: inline;
+}
+.order-ticket-details[open] .order-details-action svg {
+  transform: rotate(180deg);
+}
+.order-pagination {
+  flex-wrap: wrap;
+}
+.order-ticket li {
+  padding: 4px 0;
+  overflow-wrap: anywhere;
+}
+.order-ticket footer,
+.order-plan {
+  flex-wrap: wrap;
+}
+.order-ticket footer div,
+.order-tabs {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.order-queue-tools {
+  margin: 16px 0;
+}
+.order-tabs button {
+  padding: 8px 14px;
+  border-radius: 8px;
+  color: #384b3f;
+  background: #f1f4ee;
+}
+.order-tabs button[aria-pressed="true"] {
+  color: white;
+  background: #294b37;
+}
+.order-refresh-tools,
+.order-sync {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.order-queue-tools {
+  flex-wrap: wrap;
+}
+.order-sync {
+  color: #526158;
+  font-size: 0.82rem;
+  margin: -4px 0 14px;
+  min-height: 1.5rem;
+}
+.order-arrival,
+.order-sync-warning {
+  border-radius: 6px;
+  background: #fff1ce;
+  color: #694500;
+  padding: 4px 8px;
+}
+.order-ticket .order-wait {
+  display: block;
+  color: #765100;
+  font-weight: 600;
+  margin: 4px 0;
+}
+
+@media (max-width: 800px) {
+  .order-queue-tools {
+    flex-wrap: nowrap;
+    align-items: center;
+  }
+
+  .order-tabs {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .order-refresh-tools {
+    flex-shrink: 0;
+    gap: 6px;
+  }
+
+  .order-sound-toggle {
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+    padding: 0;
+    justify-content: center;
+  }
+
+  .order-sound-toggle span {
+    display: none;
+  }
+}
